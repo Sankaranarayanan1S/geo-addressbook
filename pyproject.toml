@@ -1,0 +1,11 @@
+[project]
+name = "geo-addressbook"
+version = "0.1.0"
+description = "Minimal FastAPI address book API with SQLite and geographic distance queries."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.115.0",
+    "sqlalchemy>=2.0.0",
+    "geopy>=2.4.0",
+]
